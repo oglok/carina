@@ -4,7 +4,7 @@
   - [v0.9.1](#v0.9.1)
     - [Allow pod migrating to other nodes when host is notReady](#allow-pod-migrating-to-other-nodes-when-host-is-notReady)
     - [helm install](#helm-install)
-    - [Seperate different disks of same type into multiple groups](#seperate-different-disks-of-same-type-into-multiple-groups)
+    - [separate different disks of same type into multiple groups](#separate-different-disks-of-same-type-into-multiple-groups)
   - [v0.10.0](#v0.10.0)
     - [provisioning raw disk](#provisioning-raw-disk)
     - [velero intergration](#velero-intergration)
